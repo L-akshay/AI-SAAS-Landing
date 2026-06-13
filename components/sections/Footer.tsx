@@ -1,6 +1,15 @@
 import { content } from '@/lib/content'
 
+// Column 0 (リソース): hrefs for each link
+const resourceHrefs = ['#', '#', '#', '#', '#pricing']
+
+// Column 1 (会社): hrefs for each link
+const companyHrefs = ['#', '#', '/about', '/contact', 'https://twitter.com/pauls_freeman', 'https://www.linkedin.com/']
+
+// Column 2 (法的情報): hrefs for each link
 const legalHrefs = ['/privacy-policy', '/terms-of-service', '/cookie-policy']
+
+const columnHrefs = [resourceHrefs, companyHrefs, legalHrefs]
 
 export function Footer() {
   return (
@@ -23,7 +32,11 @@ export function Footer() {
               <h2 className="tw-text-xl">{heading}</h2>
               <div className="tw-flex tw-flex-col tw-gap-3">
                 {links.map((link, linkIndex) => (
-                  <a key={link} href={columnIndex === 2 ? legalHrefs[linkIndex] : '#'} className="footer-link">
+                  <a
+                    key={link}
+                    href={columnHrefs[columnIndex]?.[linkIndex] ?? '#'}
+                    className="footer-link"
+                  >
                     {link}
                   </a>
                 ))}
