@@ -2,7 +2,7 @@ import { content } from '@/lib/content'
 
 export function ArticlesSection() {
   return (
-    <section className="tw-mt-5 tw-flex tw-min-h-[80vh] tw-w-full tw-flex-col tw-place-content-center tw-place-items-center tw-p-[2%] max-lg:tw-p-3">
+    <section id="articles" className="tw-mt-5 tw-flex tw-min-h-[80vh] tw-w-full tw-flex-col tw-place-content-center tw-place-items-center tw-p-[2%] max-lg:tw-p-3">
       <h3 className="reveal-up tw-text-4xl tw-font-medium max-md:tw-text-2xl">専門家によるリソースを読む</h3>
       <div className="reveal-up tw-mt-10 tw-flex tw-flex-wrap tw-place-content-center tw-gap-10 max-lg:tw-flex-col">
         {content.articles.map(([image, category, date, title]) => (

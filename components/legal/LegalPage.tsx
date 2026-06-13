@@ -23,12 +23,12 @@ export function LegalPage({
           <div className="reveal-up tw-mb-10">
             <a href="/" className="footer-link tw-inline-flex tw-items-center tw-gap-2 tw-text-sm">
               <i className="bi bi-arrow-left" />
-              <span>Back to Pixa</span>
+              <span>Pixaに戻る</span>
             </a>
           </div>
 
           <div className="tw-rounded-xl tw-border tw-border-[#1f2123] tw-bg-[#080808]/80 tw-p-8 tw-shadow-xl max-md:tw-p-5">
-            <p className="tw-text-sm tw-text-gray-400">Last updated: {updated}</p>
+            <p className="tw-text-sm tw-text-gray-400">最終更新日: {updated}</p>
             <h1 className="tw-mt-4 tw-text-5xl tw-font-semibold tw-leading-tight max-md:tw-text-3xl">{title}</h1>
             <p className="tw-mt-6 tw-text-lg tw-leading-8 tw-text-gray-200 max-md:tw-text-base">{intro}</p>
 

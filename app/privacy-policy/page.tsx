@@ -2,44 +2,44 @@ import type { Metadata } from 'next'
 import { LegalPage } from '@/components/legal/LegalPage'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy - Pixa',
-  description: 'Privacy Policy for Pixa.',
+  title: 'プライバシーポリシー - Pixa',
+  description: 'Pixaのプライバシーポリシー。',
 }
 
 export default function PrivacyPolicyPage() {
   return (
     <LegalPage
-      title="Privacy Policy"
-      updated="June 12, 2026"
-      intro="This Privacy Policy explains how Pixa collects, uses, and protects information when you use our website, products, and AI services."
+      title="プライバシーポリシー"
+      updated="2026年6月12日"
+      intro="このプライバシーポリシーは、Pixaがウェブサイト、製品、およびAIサービスの利用時に情報をどのように収集・使用・保護するかを説明しています。"
       sections={[
         {
-          heading: 'Information We Collect',
-          body: 'We may collect account details, contact information, usage data, device information, and content you provide when using Pixa features such as prompts, uploads, and API requests.',
+          heading: '収集する情報',
+          body: 'プロンプト、アップロード、APIリクエストなどのPixaの機能を利用する際に、アカウント情報、連絡先情報、利用データ、デバイス情報、およびお客様が提供したコンテンツを収集することがあります。',
         },
         {
-          heading: 'How We Use Information',
-          body: 'We use information to provide and improve the service, personalize your experience, maintain security, process payments, communicate updates, and comply with legal obligations.',
+          heading: '情報の利用目的',
+          body: 'サービスの提供と改善、パーソナライズされた体験の提供、セキュリティの維持、支払いの処理、アップデートの通知、および法的義務の遵守のために情報を使用します。',
         },
         {
-          heading: 'AI Content',
-          body: 'Prompts, generated outputs, uploaded files, and related metadata may be processed to deliver AI functionality, prevent abuse, debug issues, and improve reliability.',
+          heading: 'AIコンテンツ',
+          body: 'プロンプト、生成された出力、アップロードされたファイル、および関連するメタデータは、AI機能の提供、不正使用の防止、問題のデバッグ、および信頼性の向上のために処理されることがあります。',
         },
         {
-          heading: 'Sharing',
-          body: 'We do not sell personal information. We may share information with service providers, payment processors, infrastructure partners, analytics providers, or authorities when required by law.',
+          heading: '情報の共有',
+          body: '個人情報を販売することはありません。法律で要求される場合に、サービスプロバイダー、決済処理業者、インフラパートナー、分析プロバイダー、または当局と情報を共有することがあります。',
         },
         {
-          heading: 'Data Retention',
-          body: 'We retain information only as long as needed for the purposes described in this policy, unless a longer period is required for legal, security, or operational reasons.',
+          heading: 'データの保持',
+          body: '法的、セキュリティ上、または運用上の理由から長期間の保持が必要な場合を除き、このポリシーに記載された目的のために必要な期間のみ情報を保持します。',
         },
         {
-          heading: 'Your Choices',
-          body: 'You may request access, correction, deletion, or export of your personal information by contacting Pixa support.',
+          heading: 'お客様の権利',
+          body: 'Pixaサポートまでお問い合わせいただくことで、個人情報へのアクセス、修正、削除、またはエクスポートをリクエストすることができます。',
         },
         {
-          heading: 'Contact',
-          body: 'For privacy questions, contact us at privacy@pixa.example.',
+          heading: 'お問い合わせ',
+          body: 'プライバシーに関するご質問は、privacy@pixa.example までお問い合わせください。',
         },
       ]}
     />

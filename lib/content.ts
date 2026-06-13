@@ -5,18 +5,9 @@ export const content = {
   },
   nav: {
     logo: 'Pixa',
-    links: ['API', 'ブログ', 'ソリューション'],
-    features: '機能',
+    links: ['API連携', 'ブログ'],
     pricing: '料金',
     playground: 'プレイグラウンドを試す',
-    dropdown: [
-      ['bi-list-columns-reverse', 'プロンプトライブラリ', 'すぐ使えるプロンプトテンプレートを収録'],
-      ['bi-grid-1x2-fill', '統合インターフェース', '複数のAIモデルをひとつの画面でテスト'],
-      ['bi-globe', 'リアルタイムWeb検索', 'インターネットをリアルタイムに検索'],
-      ['bi-image-fill', '画像生成', 'プロンプトから画像を生成'],
-      ['bi-calendar-range', '履歴', '前回の会話の続きから再開'],
-      ['bi-translate', '多言語対応', '複数の言語で自然に対話'],
-    ],
   },
   hero: {
     headline1: 'すべてのAIモデルを',
@@ -123,7 +114,7 @@ export const content = {
   footer: {
     columns: [
       ['リソース', ['はじめに', 'APIドキュメント', 'APIエンドポイント', '稼働状況', '料金']],
-      ['会社', ['サポート', 'システム', 'ブログ', 'Twitter', 'LinkedIn']],
+      ['会社', ['サポート', 'ブログ', '私たちについて', 'お問い合わせ', 'Twitter', 'LinkedIn']],
       ['法的情報', ['プライバシーポリシー', '利用規約', 'Cookieポリシー']],
     ],
     copyright: '© 2026 Pixa. 全著作権所有。',

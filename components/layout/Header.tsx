@@ -7,7 +7,6 @@ const RESPONSIVE_WIDTH = 1024
 
 export function Header() {
   const [collapsed, setCollapsed] = useState(true)
-  const [dropdownOpen, setDropdownOpen] = useState(false)
   const [isDark, setIsDark] = useState(false)
   const [isMobile, setIsMobile] = useState(false)
   const headerItemsRef = useRef<HTMLDivElement>(null)
@@ -63,46 +62,15 @@ export function Header() {
         style={{ height: !collapsed && isMobile ? '90vh' : undefined }}
       >
         <nav className="tw-relative tw-flex tw-h-full max-lg:tw-h-max tw-w-max tw-gap-5 tw-text-base max-lg:tw-mt-[30px] max-lg:tw-flex-col max-lg:tw-gap-5 lg:tw-mx-auto tw-place-items-center">
-          {content.nav.links.map((link) => (
-            <a key={link} className="header-links" href="#">
+          {content.nav.links.map((link, index) => (
+            <a
+              key={link}
+              className="header-links"
+              href={index === 0 ? '#build' : '#articles'}
+            >
               {link}
             </a>
           ))}
-          <div className="tw-relative tw-flex tw-flex-col tw-place-items-center">
-            <div
-              id="nav-dropdown-toggle-0"
-              className="max-lg:tw-max-w-fit tw-flex header-links tw-gap-1 tw-place-items-center"
-              onClick={() => setDropdownOpen((value) => !value)}
-              onMouseEnter={() => window.innerWidth > RESPONSIVE_WIDTH && setDropdownOpen(true)}
-              onMouseLeave={() => window.innerWidth > RESPONSIVE_WIDTH && setTimeout(() => setDropdownOpen(false), 100)}
-            >
-              <span>{content.nav.features}</span>
-              <i className="tw-text-sm bi bi-chevron-down" />
-            </div>
-            <nav
-              id="nav-dropdown-list-0"
-              data-open={dropdownOpen}
-              onMouseEnter={() => setDropdownOpen(true)}
-              onMouseLeave={() => setDropdownOpen(false)}
-              className={`tw-scale-0 tw-opacity-0 lg:tw-fixed tw-flex lg:tw-top-[80px] lg:tw-left-1/2 lg:tw--translate-x-1/2 tw-w-[90%] tw-rounded-lg max-lg:tw-h-0 max-lg:tw-w-0 lg:tw-h-[450px] tw-overflow-hidden tw-bg-white dark:tw-bg-[#17181B] tw-duration-300 tw-transition-opacity tw-transition-height tw-shadow-lg tw-p-4 ${
-                dropdownOpen ? 'tw-opacity-100 tw-scale-100 max-lg:tw-min-h-[450px] max-lg:!tw-h-fit tw-min-w-[320px]' : ''
-              }`}
-            >
-              <div className="tw-grid max-xl:tw-flex max-xl:tw-flex-col tw-justify-around tw-grid-cols-2 tw-w-full">
-                {content.nav.dropdown.map(([icon, title, desc]) => (
-                  <a key={title} className="header-links tw-flex tw-text-left tw-gap-4 !tw-p-4" href="#">
-                    <div className="tw-font-semibold tw-text-3xl">
-                      <i className={`bi ${icon}`} />
-                    </div>
-                    <div className="tw-flex tw-flex-col tw-gap-2">
-                      <div className="tw-text-lg tw-text-black dark:tw-text-white tw-font-medium">{title}</div>
-                      <p>{desc}</p>
-                    </div>
-                  </a>
-                ))}
-              </div>
-            </nav>
-          </div>
           <a className="header-links" href="#pricing">
             {content.nav.pricing}
           </a>
